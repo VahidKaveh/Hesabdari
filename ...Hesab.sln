@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26430.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "...Hesab", "...Hesab.csproj", "{1A89F4E3-FFDF-4245-B44E-3360D595280F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A89F4E3-FFDF-4245-B44E-3360D595280F}.Debug|x86.ActiveCfg = Debug|x86
+		{1A89F4E3-FFDF-4245-B44E-3360D595280F}.Debug|x86.Build.0 = Debug|x86
+		{1A89F4E3-FFDF-4245-B44E-3360D595280F}.Release|x86.ActiveCfg = Release|x86
+		{1A89F4E3-FFDF-4245-B44E-3360D595280F}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

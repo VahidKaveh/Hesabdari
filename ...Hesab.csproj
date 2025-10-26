@@ -1,0 +1,691 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectType>local</ProjectType>
+    <ProjectVersion>7.10.377</ProjectVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{1A89F4E3-FFDF-4245-B44E-3360D595280F}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <AssemblyName>...Hesab</AssemblyName>
+    <OutputType>WinExe</OutputType>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <ItemGroup>
+    <Reference Include="AMS.Profile">
+      <HintPath>F:\Hesabdari\Update 10.0.6\AMS.Profile.dll</HintPath>
+    </Reference>
+    <Reference Include="AnalogClockaa">
+      <HintPath>F:\Hesabdari\Update 10.0.6\AnalogClockaa.dll</HintPath>
+    </Reference>
+    <Reference Include="AnalogClockControl">
+      <HintPath>F:\Hesabdari\Update 10.0.6\AnalogClockControl.dll</HintPath>
+    </Reference>
+    <Reference Include="AxInterop.TINYLib">
+      <HintPath>F:\Hesabdari\Update 10.0.6\AxInterop.TINYLib.dll</HintPath>
+    </Reference>
+    <Reference Include="BehComponents">
+      <HintPath>F:\Hesabdari\Update 10.0.6\BehComponents.dll</HintPath>
+    </Reference>
+    <Reference Include="DateTimeSelector">
+      <HintPath>F:\Hesabdari\Update 10.0.6\DateTimeSelector.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar2">
+      <HintPath>F:\Hesabdari\Update 10.0.6\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="ExtensionDate">
+      <HintPath>F:\Hesabdari\Update 10.0.6\ExtensionDate.dll</HintPath>
+    </Reference>
+    <Reference Include="FarsiLibrary.Resources">
+      <HintPath>F:\Hesabdari\Update 10.0.6\FarsiLibrary.Resources.dll</HintPath>
+    </Reference>
+    <Reference Include="FarsiLibrary.Utils">
+      <HintPath>F:\Hesabdari\Update 10.0.6\FarsiLibrary.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="FarsiLibrary.Win">
+      <HintPath>F:\Hesabdari\Update 10.0.6\FarsiLibrary.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="PARSGREEN">
+      <HintPath>F:\Hesabdari\Update 10.0.6\PARSGREEN.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Base">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Stimulsoft.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Stimulsoft.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Controls.Win">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Stimulsoft.Controls.Win.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Stimulsoft.Report">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Stimulsoft.Report.dll</HintPath>
+    </Reference>
+    <Reference Include="Stimulsoft.Report.Win">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Stimulsoft.Report.Win.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Web.Services" />
+    <Compile Include="AssemblyInfo.cs" />
+    <Compile Include="Global.cs" />
+    <Compile Include="Class0.cs" />
+    <Compile Include="TakHesab\Backuppath.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\BackupRestore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Class2.cs" />
+    <Compile Include="Class3.cs" />
+    <Compile Include="TakHesab\BackupClose.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class4.cs" />
+    <Compile Include="Class5.cs" />
+    <Compile Include="Class6.cs" />
+    <Compile Include="Class7.cs" />
+    <Compile Include="Class8.cs" />
+    <Compile Include="Class9.cs" />
+    <Compile Include="Mobile_Accounting\Frm_OrderSelectDate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_EslahDate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Faktorkharid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtComponent1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_ResidNote1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtSefaresh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtTamir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchBedehkar1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_MonthReport1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Hesabdaftari.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sbtposhesab6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_HesabCtmAll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtDCashVD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_sbtsnewserv1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_HesabCtm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sbtposhesab5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchBedehkarVD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchOrder1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SelectDate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Rprcomused.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_UsersWork.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sbtposhesab4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sbtposhesab3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sbtposhesab2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sbtposhesab1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_aTraz.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class10.cs" />
+    <Compile Include="Mobile_Accounting\Frm_EditTotalOrderinfo1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_FaktorTamir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtComponent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtTamir1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtTwork.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchDCashP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\n_hesabdataDataSet.cs" />
+    <Compile Include="TakHesab\n_hesabdataDataSetTableAdapters\ComgroupTableAdapter.cs" />
+    <Compile Include="TakHesab\n_hesabdataDataSetTableAdapters\khadamatTableAdapter.cs" />
+    <Compile Include="TakHesab\n_hesabdataDataSetTableAdapters\usersettingTableAdapter.cs" />
+    <Compile Include="TakHesab\n_hesabdataDataSetTableAdapters\faktorkharidTableAdapter.cs" />
+    <Compile Include="TakHesab\n_hesabdataDataSetTableAdapters\shfaktorTableAdapter.cs" />
+    <Compile Include="TakHesab\n_hesabdataDataSetTableAdapters\tovzihpishTableAdapter.cs" />
+    <Compile Include="TakHesab\n_hesabdataDataSetTableAdapters\TableAdapterManager.cs" />
+    <Compile Include="Mobile_Accounting\Frm_Hide.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Otanzim.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Userindex1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Userindex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_Capture1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sbtposhesab.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Pos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\SMSAutoTahvil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\SMSpanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Zwork.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_AccessoryReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_TamirReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Backfaktor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_CashTotalbill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_CashTrans.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_EditCtm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Hesabdaftari1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Hesabdaftarinew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_MonthReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Personel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtCost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_sbtsnewserv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchCost.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchCtm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchO3Left.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_ServerIP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Userdefult.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Usernew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Users.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SMSRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_sbtsmsnumber.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Search_Personel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\SMSAnswer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SMSPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Ownsms.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\DatabaseDataSet.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\OrdersTableAdapter.cs" />
+    <Compile Include="Mobile_Accounting\Frm_Bardasht.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_BarPass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Enteghal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_Fastservice1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtTahvil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_SearchFastserv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Searchtaahod.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_fastDCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\AccessoryinfoTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\Bedehkar_BestankarTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\Cash1TableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass5.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\ComponentTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\ComputerTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\Computer2TableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\Computer3TableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\CostsTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\FaktorRepairsTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\CustomersTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\FaktorTabelTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass6.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\IDFaktorfarTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass7.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\LoosTTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\MobileTypeTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\OthersetTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\ProbleminfoTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\RegisterTTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\RepairmanTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\ServiceinfoTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\SetmodelTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\SettypeTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\ShopTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\SoodcomTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\SowtitasviriTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\TelephoneTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\TelevisionTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass8.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass9.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass10.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass11.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\ProblemsinfoTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\Computer1TableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\GClass12.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\LaptopTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\CashAccountTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\LiabilityCreditTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\MonitorTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\ResidTextTableAdapter.cs" />
+    <Compile Include="TakHesab\DatabaseDataSetTableAdapters\TableAdapterManager.cs" />
+    <Compile Include="TakHesab\Frm_FastFinish.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SalesCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtDCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Selectctm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_ShopPass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_Taahod.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_NewComponent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_EditTotalOrderinfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_Rprcash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_Rprpardakht.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchLoos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Frm_Arm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Asli.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Cash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Chart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_EditRprman.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_EditSefaresh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_ResidNote.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Sarmaye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtDCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtDDCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtLoss.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtMoshtari.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtPCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtPCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtPPCash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SbtTamirkar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchBedehkar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchComFaktor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_SearchRprman.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_Shop.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_TotalOrderinfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mobile_Accounting\Frm_EditComponent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Printersetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Probleminfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class13.cs" />
+    <Compile Include="TakHesab\Splashscreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\SMSService\v2.cs" />
+    <Compile Include="TakHesab\SMSService\Messages.cs" />
+    <Compile Include="TakHesab\SMSService\News.cs" />
+    <Compile Include="TakHesab\SMSService\RequestDelivery.cs" />
+    <Compile Include="TakHesab\SMSService\RequestInfo.cs" />
+    <Compile Include="TakHesab\SMSService\SendType.cs" />
+    <Compile Include="TakHesab\SMSService\SendSMSCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\SendSMSCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\GetMessageStatusCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\GetMessageStatusCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\GetCreditCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\GetCreditCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\CheckMessageIDsCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\CheckMessageIDsCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\GetReceiveMessagesCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\GetReceiveMessagesCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\GetCountForPostalCodeCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\GetCountForPostalCodeCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\SendBulkSmsToPostalCodeCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\SendBulkSmsToPostalCodeCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\GetBulkRequestInfoCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\GetBulkRequestInfoCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\SMSService\GetNewsListCompletedEventHandler.cs" />
+    <Compile Include="TakHesab\SMSService\GetNewsListCompletedEventArgs.cs" />
+    <Compile Include="TakHesab\Z_Comgroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TakHesab\Properties\Resources.cs" />
+    <Compile Include="TakHesab\Properties\Settings.cs" />
+    <Compile Include="_Module_{9AEB6209-80F5-41EC-ACF2-6E2397D92013}.cs" />
+    <Compile Include="Class15.cs" />
+    <Compile Include="Class16.cs" />
+    <EmbeddedResource Include="TakHesab.Backuppath.resources" />
+    <EmbeddedResource Include="TakHesab.BackupRestore.resources" />
+    <EmbeddedResource Include="TakHesab.BackupClose.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_OrderSelectDate.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_EslahDate.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Faktorkharid.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtComponent1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_ResidNote1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtSefaresh.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtTamir.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchBedehkar1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_MonthReport1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Hesabdaftari.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sbtposhesab6.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_HesabCtmAll.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtDCashVD.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_sbtsnewserv1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_HesabCtm.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sbtposhesab5.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchBedehkarVD.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchOrder1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SelectDate.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Rprcomused.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_UsersWork.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sbtposhesab4.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sbtposhesab3.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sbtposhesab2.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sbtposhesab1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_aTraz.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_EditTotalOrderinfo1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_FaktorTamir.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtComponent.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtTamir1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Hide.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Otanzim.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtTwork.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchDCashP.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchOrder.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Userindex1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Userindex.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_Capture1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sbtposhesab.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Pos.resources" />
+    <EmbeddedResource Include="TakHesab.SMSAutoTahvil.resources" />
+    <EmbeddedResource Include="TakHesab.SMSpanel.resources" />
+    <EmbeddedResource Include="TakHesab.Zwork.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_AccessoryReport.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_TamirReport.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Backfaktor.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_CashTotalbill.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_CashTrans.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_EditCtm.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Hesabdaftari1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Hesabdaftarinew.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_MonthReport.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Personel.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtCost.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_sbtsnewserv.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchCost.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchCtm.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchO3Left.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_ServerIP.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Userdefult.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Usernew.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Users.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SMSRegister.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_sbtsmsnumber.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Search_Personel.resources" />
+    <EmbeddedResource Include="TakHesab.SMSAnswer.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SMSPanel.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Ownsms.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Bardasht.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_BarPass.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Enteghal.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_Fastservice1.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Login.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtTahvil.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_SearchFastserv.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Searchtaahod.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_fastDCash.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_FastFinish.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SalesCom.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtDCash.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Selectctm.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_ShopPass.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_Taahod.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_NewComponent.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_EditTotalOrderinfo.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_Rprcash.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_Rprpardakht.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchLoos.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_About.resources" />
+    <EmbeddedResource Include="TakHesab.Frm_Arm.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Asli.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Cash.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Chart.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_EditRprman.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_EditSefaresh.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Register.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_ResidNote.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Sarmaye.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtDCheck.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtDDCash.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtLoss.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtMoshtari.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtPCash.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtPCheck.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtPPCash.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SbtTamirkar.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchBedehkar.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchCheck.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchCom.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchComFaktor.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_SearchRprman.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_Shop.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_TotalOrderinfo.resources" />
+    <EmbeddedResource Include="Mobile_Accounting.Frm_EditComponent.resources" />
+    <EmbeddedResource Include="TakHesab.Printersetting.resources" />
+    <EmbeddedResource Include="TakHesab.Probleminfo.resources" />
+    <EmbeddedResource Include="TakHesab.Splashscreen.resources" />
+    <EmbeddedResource Include="TakHesab.Z_Comgroup.resources" />
+    <EmbeddedResource Include="...Hesab.exe.licenses" />
+    <EmbeddedResource Include="...Hesab.g.resources" />
+    <EmbeddedResource Include="aR3nbf8dQp2feLmk31.lSfgApatkdxsVcGcrktoFd.resources" />
+    <EmbeddedResource Include="TakHesab.Properties.Resources.resources" />
+    <Reference Include="Telerik.WinControls">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Telerik.WinControls.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.GridView">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Telerik.WinControls.GridView.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.WinControls.UI">
+      <HintPath>F:\Hesabdari\Update 10.0.6\Telerik.WinControls.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="TelerikCommon">
+      <HintPath>F:\Hesabdari\Update 10.0.6\TelerikCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="VistaClockProject">
+      <HintPath>F:\Hesabdari\Update 10.0.6\VistaClockProject.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
